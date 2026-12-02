@@ -1,0 +1,33 @@
+{
+  "$comment": "Time-bound npm audit exceptions (high/critical only). Every finding below is a DEV-ONLY tool (build/test harness) that never ships in dist/ — verified via `npm audit --json` dependency paths. Each entry MUST carry an expiry; the gate script fails on expired entries and on any non-allowlisted high/critical, so exceptions cannot linger silently. Review monthly. Last reviewed: 2026-09-17.",
+  "allow": [
+    {
+      "advisory": "GHSA-4w7w-66w2-5vf9",
+      "package": "vite",
+      "severity": "high",
+      "reason": "Dev-only build tool. Fix requires vite 8 major; tracked.",
+      "expires": "2026-12-17"
+    },
+    {
+      "advisory": "GHSA-v6wh-96g9-6wx3",
+      "package": "vite",
+      "severity": "high",
+      "reason": "Dev-only build tool. Fix requires vite 8 major; tracked.",
+      "expires": "2026-12-17"
+    },
+    {
+      "advisory": "GHSA-fx2h-pf6j-xcff",
+      "package": "vite",
+      "severity": "high",
+      "reason": "Dev-only build tool. Fix requires vite 8 major; tracked.",
+      "expires": "2026-12-17"
+    },
+    {
+      "advisory": "GHSA-5xrq-8626-4rwp",
+      "package": "vitest",
+      "severity": "critical",
+      "reason": "Dev-only test runner. Fix requires vitest 5 major; tracked.",
+      "expires": "2026-12-17"
+    }
+  ]
+}

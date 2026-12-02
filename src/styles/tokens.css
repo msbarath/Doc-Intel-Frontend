@@ -1,0 +1,110 @@
+/**
+ * Design tokens: semantic color palette as RGB triplets.
+ *
+ * Tailwind maps its palette to these variables (see tailwind.config.js),
+ * so switching `:root` <-> `.dark` re-themes the ENTIRE app without
+ * touching components. Light values preserve the existing look exactly;
+ * dark values are intentionally designed (not inverted).
+ *
+ * Naming mirrors Tailwind scales so `bg-neutral-50`, `text-green-900`,
+ * `border-indigo-200`, … all keep working in both themes. The `indigo`
+ * ramp is the single primary brand accent; `blue` remains for
+ * backward compatibility only.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Page / sunken / borders / text ramp */
+  --c-neutral-50: 250 250 250;
+  --c-neutral-100: 244 244 245;
+  --c-neutral-200: 228 228 231;
+  --c-neutral-300: 212 212 216;
+  --c-neutral-400: 161 161 170;
+  --c-neutral-500: 113 113 122;
+  --c-neutral-600: 82 82 91;
+  --c-neutral-700: 63 63 70;
+  --c-neutral-800: 39 39 42;
+  --c-neutral-900: 24 24 27;
+  --c-neutral-950: 9 9 11;
+
+  /* Fixed accents (identical in both themes) */
+  --c-white: 255 255 255;
+  --c-black: 0 0 0;
+
+  /* Elevated surface used for cards/header/sidebar in dark mode */
+  --c-surface: 255 255 255;
+
+  --c-blue-50: 239 246 255;
+  --c-blue-100: 219 234 254;
+  --c-blue-200: 191 219 254;
+  --c-blue-300: 147 197 253;
+  --c-blue-400: 96 165 250;
+  --c-blue-500: 59 130 246;
+  --c-blue-600: 37 99 235;
+  --c-blue-700: 29 78 216;
+  --c-blue-800: 30 64 175;
+  --c-blue-900: 30 58 138;
+
+  /* Primary brand accent: deep professional indigo. This is the single
+     deliberate accent for CTAs, active nav, focus rings, and links. */
+  --c-indigo-50: 238 242 255;
+  --c-indigo-100: 224 231 255;
+  --c-indigo-200: 199 210 254;
+  --c-indigo-300: 165 180 252;
+  --c-indigo-400: 129 140 248;
+  --c-indigo-500: 99 102 241;
+  --c-indigo-600: 79 70 229;
+  --c-indigo-700: 67 56 202;
+  --c-indigo-800: 55 48 163;
+  --c-indigo-900: 49 46 129;
+
+  --c-red-50: 254 242 242;
+  --c-red-100: 254 226 226;
+  --c-red-200: 254 202 202;
+  --c-red-300: 252 165 165;
+  --c-red-400: 248 113 113;
+  --c-red-500: 239 68 68;
+  --c-red-600: 220 38 38;
+  --c-red-700: 185 28 28;
+  --c-red-800: 153 27 27;
+  --c-red-900: 127 29 29;
+
+  --c-green-50: 240 253 244;
+  --c-green-100: 220 252 231;
+  --c-green-200: 187 247 208;
+  --c-green-300: 134 239 172;
+  --c-green-400: 74 222 128;
+  --c-green-500: 34 197 94;
+  --c-green-600: 22 163 74;
+  --c-green-700: 21 128 61;
+  --c-green-800: 22 101 52;
+  --c-green-900: 20 83 45;
+
+  --c-amber-50: 255 251 235;
+  --c-amber-100: 254 243 199;
+  --c-amber-200: 253 230 138;
+  --c-amber-300: 252 211 77;
+  --c-amber-400: 251 191 36;
+  --c-amber-500: 245 158 11;
+  --c-amber-600: 217 119 6;
+  --c-amber-700: 180 83 9;
+  --c-amber-800: 146 64 14;
+  --c-amber-900: 120 53 15;
+
+  /* Graph visualization */
+  --c-graph-edge: 163 163 170;
+  --c-graph-label: 82 82 91;
+  --c-graph-node: 255 255 255;
+  --c-graph-node-stroke: 82 82 91;
+  --c-graph-name: 24 24 27;
+  --c-graph-seed: 37 99 235;
+  --c-graph-canvas: 250 250 250;
+
+  /* Premium elevation + focus (used by globals.css utilities) */
+  --shadow-elegant: 0 1px 2px 0 rgb(9 9 11 / 0.05), 0 4px 16px -4px rgb(9 9 11 / 0.08);
+  --shadow-float: 0 8px 30px -8px rgb(9 9 11 / 0.18), 0 2px 8px -2px rgb(9 9 11 / 0.08);
+  --shadow-card: 0 1px 2px 0 rgb(9 9 11 / 0.04);
+  --ring-focus: 0 0 0 3px rgb(99 102 241 / 0.18);
+}
+
